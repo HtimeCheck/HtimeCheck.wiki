@@ -1,5 +1,5 @@
 ### Home
-* [Home] (https://github.com/HtimeCheck/HtimeCheck/wiki)
+* [Home](https://github.com/HtimeCheck/HtimeCheck/wiki)
 
 ### 총 기능 설명
 
